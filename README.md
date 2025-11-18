@@ -1,2 +1,2 @@
 # drinkcounter
-Feedback repository for Drinkcounter
+Feedback repository for drinkcounter.de
